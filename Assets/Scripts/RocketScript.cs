@@ -11,9 +11,9 @@ public class RocketScript : MonoBehaviour
     public KeyCode right;
     public KeyCode up;
 
-    public float moveSpeed = 20f;
+    public float moveSpeed = 5f;
     public float rotationSpeed = 50f;
-    public int fuelLeft = 500;
+    public int fuelLeft = 20;
 
     public Rigidbody2D myRigid;
     public ParticleSystem myPart;
@@ -50,7 +50,7 @@ public class RocketScript : MonoBehaviour
                         myPart.Play();    
                     }
                     
-                    myRigid.AddForce(this.transform.up*moveSpeed);
+                    myRigid.AddForce(transform.up * moveSpeed, ForceMode2D.Impulse);
                     fuelLeft--;
                 }
         }

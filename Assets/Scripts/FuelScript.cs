@@ -1,13 +1,9 @@
 using UnityEngine;
 
-public class BackgroundScript : MonoBehaviour
+public class FuelScript : MonoBehaviour
 {
 
-    public float speed;
-
-    [SerializeField]
-    private Renderer bgRenderer;
-
+    public GameObject rocket_0;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -18,6 +14,6 @@ public class BackgroundScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        bgRenderer.material.mainTextureOffset += new Vector2(speed * Time.deltaTime, 0);
+        
     }
 }
