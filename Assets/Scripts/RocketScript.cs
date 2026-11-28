@@ -7,13 +7,17 @@ using UnityEngine;
 public class RocketScript : MonoBehaviour
 {
 
+    public GameStateManager gameState;
+
     public KeyCode left;
     public KeyCode right;
     public KeyCode up;
 
-    public float moveSpeed = 5f;
+    public float moveSpeed = 2f;
     public float rotationSpeed = 50f;
-    public int fuelLeft = 20;
+    public int fuelLeft;
+
+    
 
     public Rigidbody2D myRigid;
     public ParticleSystem myPart;
@@ -28,15 +32,15 @@ public class RocketScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        //move upward
-        if (Input.GetKey(left))
-        {
-            this.transform.Rotate(new Vector3(0f,0f,50f)*Time.deltaTime);       
-        }
-        if (Input.GetKey(right))
-        {
-            this.transform.Rotate(new Vector3(0f,0f,-50f)*Time.deltaTime);
-        }
+        // //rotate
+        // if (Input.GetKey(left))
+        // {
+        //     this.transform.Rotate(new Vector3(0f,0f,50f)*Time.deltaTime);       
+        // }
+        // if (Input.GetKey(right))
+        // {
+        //     this.transform.Rotate(new Vector3(0f,0f,-50f)*Time.deltaTime);
+        // }
     }
 
     void FixedUpdate()
@@ -49,9 +53,8 @@ public class RocketScript : MonoBehaviour
                     {
                         myPart.Play();    
                     }
-                    
-                    myRigid.AddForce(transform.up * moveSpeed, ForceMode2D.Impulse);
-                    fuelLeft--;
+                    myRigid.AddForce(new Vector3(0, 1, 0)* moveSpeed, ForceMode2D.Impulse);
+                    gameState.fuelLeft--;
                 }
         }
         else

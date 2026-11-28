@@ -1,2 +1,22 @@
 fileFormatVersion: 2
 guid: 748996fa45b4dd142a2500ece03a4886
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - rocket: {instanceID: 0}
+  - spriteRenderer: {instanceID: 0}
+  - fuel0: {fileID: 4152862011682097102, guid: e6292e5a9976ac442a24510f863d6402, type: 3}
+  - fuel1: {fileID: -4348898000019432247, guid: e6292e5a9976ac442a24510f863d6402, type: 3}
+  - fuel2: {fileID: 7531496320130408486, guid: e6292e5a9976ac442a24510f863d6402, type: 3}
+  - fuel3: {fileID: 4067184523661527630, guid: e6292e5a9976ac442a24510f863d6402, type: 3}
+  - fuel4: {fileID: -4245544990217329590, guid: e6292e5a9976ac442a24510f863d6402, type: 3}
+  - fuel5: {fileID: -6383583764895610027, guid: e6292e5a9976ac442a24510f863d6402, type: 3}
+  - fuel6: {fileID: -2870983852516687446, guid: e6292e5a9976ac442a24510f863d6402, type: 3}
+  - fuel7: {fileID: 8406685828834702537, guid: e6292e5a9976ac442a24510f863d6402, type: 3}
+  - fuel8: {fileID: 320212082980022691, guid: e6292e5a9976ac442a24510f863d6402, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
