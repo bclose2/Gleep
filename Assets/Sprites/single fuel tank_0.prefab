@@ -10,10 +10,10 @@ GameObject:
   m_Component:
   - component: {fileID: 1696525014949776954}
   - component: {fileID: 3993974856497081201}
-  - component: {fileID: 9045591727087699165}
   - component: {fileID: -2854283826872843748}
   - component: {fileID: -7768826459345981633}
   - component: {fileID: -2940672914541962780}
+  - component: {fileID: 7890087280526512849}
   m_Layer: 0
   m_Name: single fuel tank_0
   m_TagString: Untagged
@@ -95,22 +95,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!114 &9045591727087699165
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3856991853948245803}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e6f633115316734ab4cad12e0312963, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::boostScript
-  gameState: {fileID: 0}
-  myPart: {fileID: 0}
-  movespeed: -5
-  deleteBoostX: -15
 --- !u!61 &-2854283826872843748
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -4960,3 +4944,19 @@ ParticleSystemRenderer:
   m_MeshWeighting1: 1
   m_MeshWeighting2: 1
   m_MeshWeighting3: 1
+--- !u!114 &7890087280526512849
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3856991853948245803}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e6f633115316734ab4cad12e0312963, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::boostScript
+  gameState: {fileID: 0}
+  myPart: {fileID: 0}
+  movespeed: -5
+  deleteBoostX: -15
