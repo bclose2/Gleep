@@ -20,7 +20,7 @@ public class GameStateManager : MonoBehaviour
 
     //variables
     public int fuelLeft = 50;
-    public bool addPoints = false;
+    public bool playing = false;
     
     //for scoring
     public float timer = 0;
@@ -43,7 +43,7 @@ public class GameStateManager : MonoBehaviour
 
         if (rocket.transform.position.y < -2.25)
         {
-            addPoints=false;
+            playing=false;
             fuelLeft=0;
             finalScore.text = points.ToString();
             gameOverScreen.SetActive(true);
@@ -55,7 +55,7 @@ public class GameStateManager : MonoBehaviour
     void FixedUpdate()
     {
 
-        if (addPoints == true)
+        if (playing == true)
         {
             if (timer < pointsTime)
             {

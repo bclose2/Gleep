@@ -8,7 +8,7 @@ public class rockScript : MonoBehaviour
 
     void OnTriggerExit2D()
     {
-        gameState.addPoints=true;
+        gameState.playing=true;
         Destroy (gameObject);
     } 
 

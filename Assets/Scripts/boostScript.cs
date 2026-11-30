@@ -1,22 +1,26 @@
+using JetBrains.Annotations;
+using UnityEditor.UIElements;
 using UnityEngine;
 
 public class boostScript : MonoBehaviour
 {
 
     public GameStateManager gameState;
+    public ParticleSystem myPart;
+
     public int movespeed = -5;
     public int deleteBoostX = -15;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        gameState = GameObject.FindGameObjectWithTag("gameState").GetComponent<GameStateManager>();
     }
 
     // Update is called once per frame
     void Update()
     {
-        transform.position = transform.position + new Vector3 (movespeed, 0, 0) * Time.deltaTime;
+        transform.position = transform.position + new Vector3(movespeed, 0, 0) * Time.deltaTime;
         if (transform.position.x < deleteBoostX)
         {
             Destroy(gameObject);
@@ -25,7 +29,17 @@ public class boostScript : MonoBehaviour
 
     public void OnTriggerEnter2D(Collider2D collision)
     {
-        //if its the rocket
-        //add fuel
+        if (gameState.playing == true)
+        {
+            if (collision.transform.gameObject.name == "rocket_0")
+            {
+                if (!myPart.isPlaying)
+                {
+                    myPart.Play();
+                }
+                gameState.fuelLeft += 20;
+                Destroy(gameObject);
+            }
+        }
     }
 }
