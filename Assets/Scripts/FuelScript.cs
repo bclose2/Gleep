@@ -40,6 +40,7 @@ public class FuelScript : MonoBehaviour
     {
         player = GameObject.Find("rocket_0").transform;
         rocket = GameObject.Find("rocket_0");
+        updateFuelIcon();
     }
 
     // Update is called once per frame
@@ -48,9 +49,14 @@ public class FuelScript : MonoBehaviour
         //follow player
         transform.position = new UnityEngine.Vector3(player.position.x - 7, player.position.y + 3, player.position.z - 5);
 
-        //
-        fuelLeft = gameState.fuelLeft;
-        if (fuelLeft <= 70)
+        updateFuelIcon();
+       
+    }
+
+    void updateFuelIcon()
+    {
+         fuelLeft = gameState.fuelLeft;
+        if (fuelLeft >= 70)
         {
             spriteRenderer.sprite = fuel8;
         }
@@ -87,4 +93,5 @@ public class FuelScript : MonoBehaviour
             spriteRenderer.sprite = fuel0;
         }
     }
+
 }

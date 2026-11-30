@@ -9,8 +9,8 @@ public class RocketScript : MonoBehaviour
 
     public GameStateManager gameState;
 
-    public KeyCode left;
-    public KeyCode right;
+    //public KeyCode left;
+    //public KeyCode right;
     public KeyCode up;
 
     public float moveSpeed = 2f;
@@ -47,7 +47,7 @@ public class RocketScript : MonoBehaviour
     {
         if (Input.GetKey(up))
         {
-            if (fuelLeft > 0)
+            if (gameState.fuelLeft > 0)
                 {
                     if (!myPart.isPlaying)
                     {
