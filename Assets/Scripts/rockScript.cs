@@ -8,8 +8,11 @@ public class rockScript : MonoBehaviour
 
     void OnTriggerExit2D()
     {
-        gameState.playing=true;
-        Destroy (gameObject);
-    } 
+        if (gameObject.name == "rocket_0")
+        {
+            gameState.playing = true;
+            Destroy(gameObject);
+        }
+    }
 
 }

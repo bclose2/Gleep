@@ -16,6 +16,7 @@ public class GameStateManager : MonoBehaviour
     public FuelScript fuelScript;
     public GameObject rock;
     public GameObject gameOverScreen;
+    public GameObject startScreen;
 
 
     //variables
@@ -34,12 +35,13 @@ public class GameStateManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-
+        startScreen.SetActive(true);
     }
 
     // Update is called once per frame
     void Update()
     {
+
 
         if (rocket.transform.position.y < -2.25)
         {
@@ -57,6 +59,7 @@ public class GameStateManager : MonoBehaviour
 
         if (playing == true)
         {
+            startScreen.SetActive(false);
             if (timer < pointsTime)
             {
                 timer++;
