@@ -32,15 +32,15 @@ public class RocketScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        // //rotate
-        // if (Input.GetKey(left))
-        // {
-        //     this.transform.Rotate(new Vector3(0f,0f,50f)*Time.deltaTime);       
-        // }
-        // if (Input.GetKey(right))
-        // {
-        //     this.transform.Rotate(new Vector3(0f,0f,-50f)*Time.deltaTime);
-        // }
+        if (this.transform.position.y > 81)
+        {
+            transform.position = new Vector3(0,80,0);
+        }
+
+        if (this.transform.position.y < -2.3)
+        {
+            transform.position = new Vector3(0,-2,0);
+        }
     }
 
     void FixedUpdate()

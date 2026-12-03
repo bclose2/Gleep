@@ -42,7 +42,6 @@ public class GameStateManager : MonoBehaviour
     void Update()
     {
 
-
         if (rocket.transform.position.y < -2.25)
         {
             playing=false;

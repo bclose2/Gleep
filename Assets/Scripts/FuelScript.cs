@@ -47,7 +47,7 @@ public class FuelScript : MonoBehaviour
     void Update()
     {
         //follow player
-        transform.position = new UnityEngine.Vector3(player.position.x - 7, player.position.y + 3, player.position.z - 5);
+        transform.position = new UnityEngine.Vector3(player.position.x - 8, player.position.y + 4, player.position.z - 5);
 
         updateFuelIcon();
        

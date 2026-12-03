@@ -6,7 +6,6 @@ public class boostScript : MonoBehaviour
 {
 
     public GameStateManager gameState;
-    public ParticleSystem myPart;
 
     public int movespeed = -5;
     public int deleteBoostX = -15;
@@ -33,11 +32,8 @@ public class boostScript : MonoBehaviour
         {
             if (collision.transform.gameObject.name == "rocket_0")
             {
-                if (!myPart.isPlaying)
-                {
-                    myPart.Play();
-                }
                 gameState.fuelLeft += 20;
+                gameState.points += 100;
                 Destroy(gameObject);
             }
         }
