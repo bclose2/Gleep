@@ -17,7 +17,7 @@ public class RocketScript : MonoBehaviour
     public float rotationSpeed = 50f;
     public int fuelLeft;
 
-    
+
 
     public Rigidbody2D myRigid;
     public ParticleSystem myPart;
@@ -34,12 +34,12 @@ public class RocketScript : MonoBehaviour
     {
         if (this.transform.position.y > 81)
         {
-            transform.position = new Vector3(0,80,0);
+            transform.position = new Vector3(0, 80, 0);
         }
 
         if (this.transform.position.y < -2.3)
         {
-            transform.position = new Vector3(0,-2,0);
+            transform.position = new Vector3(0, -2, 0);
         }
     }
 
@@ -48,14 +48,14 @@ public class RocketScript : MonoBehaviour
         if (Input.GetKey(up))
         {
             if (gameState.fuelLeft > 0)
+            {
+                if (!myPart.isPlaying)
                 {
-                    if (!myPart.isPlaying)
-                    {
-                        myPart.Play();    
-                    }
-                    myRigid.AddForce(new Vector3(0, 1, 0)* moveSpeed, ForceMode2D.Impulse);
-                    gameState.fuelLeft--;
+                    myPart.Play();
                 }
+                myRigid.AddForce(new Vector3(0, 1, 0) * moveSpeed, ForceMode2D.Impulse);
+                gameState.fuelLeft--;
+            }
         }
         else
         {

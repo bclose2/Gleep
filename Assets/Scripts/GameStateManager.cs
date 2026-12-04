@@ -22,14 +22,14 @@ public class GameStateManager : MonoBehaviour
     //variables
     public int fuelLeft = 50;
     public bool playing = false;
-    
+
     //for scoring
     public float timer = 0;
     public float pointsTime = 1;
     public int points = 0;
     public Text score;
     public Text finalScore;
-    
+
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -44,8 +44,8 @@ public class GameStateManager : MonoBehaviour
 
         if (rocket.transform.position.y < -2.25)
         {
-            playing=false;
-            fuelLeft=0;
+            playing = false;
+            fuelLeft = 0;
             finalScore.text = points.ToString();
             gameOverScreen.SetActive(true);
         }

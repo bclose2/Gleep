@@ -19,8 +19,6 @@ public class FuelScript : MonoBehaviour
     public GameObject rocket;
 
     public int fuelLeft;
-    
-
 
 
     //sprites for different amounts of fuel
@@ -50,12 +48,12 @@ public class FuelScript : MonoBehaviour
         transform.position = new UnityEngine.Vector3(player.position.x - 8, player.position.y + 4, player.position.z - 5);
 
         updateFuelIcon();
-       
+
     }
 
     void updateFuelIcon()
     {
-         fuelLeft = gameState.fuelLeft;
+        fuelLeft = gameState.fuelLeft;
         if (fuelLeft >= 70)
         {
             spriteRenderer.sprite = fuel8;
@@ -88,7 +86,7 @@ public class FuelScript : MonoBehaviour
         {
             spriteRenderer.sprite = fuel1;
         }
-        else if (fuelLeft == 0)
+        else if (fuelLeft <= 0)
         {
             spriteRenderer.sprite = fuel0;
         }
